@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "title": "Call of Duty: Modern Warfare",
+    "price": 60,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.5,
+    "releaseDate": "2019-10-25"
+  },
+  {
+    "id": 2,
+    "title": "God of War Ragnarok",
+    "price": 70,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PS5"],
+    "rating": 4.9,
+    "releaseDate": "2022-11-09"
+  },
+  {
+    "id": 3,
+    "title": "Elden Ring",
+    "price": 65,
+    "categoryId": 2,
+    "isFeatured": true,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.8,
+    "releaseDate": "2022-02-25"
+  },
+  {
+    "id": 4,
+    "title": "The Witcher 3",
+    "price": 40,
+    "categoryId": 2,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5", "Xbox", "Switch"],
+    "rating": 4.9,
+    "releaseDate": "2015-05-19"
+  },
+  {
+    "id": 5,
+    "title": "FIFA 24",
+    "price": 65,
+    "categoryId": 3,
+    "isFeatured": true,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.2,
+    "releaseDate": "2023-09-29"
+  },
+  {
+    "id": 6,
+    "title": "NBA 2K24",
+    "price": 65,
+    "categoryId": 3,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.1,
+    "releaseDate": "2023-09-08"
+  },
+  {
+    "id": 7,
+    "title": "Civilization VI",
+    "price": 30,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC", "Switch"],
+    "rating": 4.6,
+    "releaseDate": "2016-10-21"
+  },
+  {
+    "id": 8,
+    "title": "StarCraft II",
+    "price": 25,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 4.7,
+    "releaseDate": "2010-07-27"
+  },
+  {
+    "id": 9,
+    "title": "Minecraft",
+    "price": 30,
+    "categoryId": 5,
+    "isFeatured": true,
+    "platforms": ["PC", "PS5", "Xbox", "Switch", "Mobile"],
+    "rating": 4.9,
+    "releaseDate": "2011-11-18"
+  },
+  {
+    "id": 10,
+    "title": "Rust",
+    "price": 40,
+    "categoryId": 5,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 4.3,
+    "releaseDate": "2018-02-08"
+  },
+  {
+    "id": 11,
+    "title": "Cyberpunk 2077",
+    "price": 60,
+    "categoryId": 2,
+    "isFeatured": true,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.4,
+    "releaseDate": "2020-12-10"
+  },
+  {
+    "id": 12,
+    "title": "Assassin's Creed Valhalla",
+    "price": 55,
+    "categoryId": 1,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.3,
+    "releaseDate": "2020-11-10"
+  },
+  {
+    "id": 13,
+    "title": "Gran Turismo 7",
+    "price": 70,
+    "categoryId": 3,
+    "isFeatured": true,
+    "platforms": ["PS5"],
+    "rating": 4.6,
+    "releaseDate": "2022-03-04"
+  },
+  {
+    "id": 14,
+    "title": "Age of Empires IV",
+    "price": 50,
+    "categoryId": 4,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 4.5,
+    "releaseDate": "2021-10-28"
+  },
+  {
+    "id": 15,
+    "title": "Subnautica",
+    "price": 35,
+    "categoryId": 5,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.7,
+    "releaseDate": "2018-01-23"
+  },
+  {
+    "id": 16,
+    "title": "Hades",
+    "price": 25,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC", "Switch", "PS5", "Xbox"],
+    "rating": 4.8,
+    "releaseDate": "2020-09-17"
+  },
+  {
+    "id": 17,
+    "title": "Forza Horizon 5",
+    "price": 60,
+    "categoryId": 3,
+    "isFeatured": true,
+    "platforms": ["PC", "Xbox"],
+    "rating": 4.8,
+    "releaseDate": "2021-11-09"
+  },
+  {
+    "id": 18,
+    "title": "Valheim",
+    "price": 20,
+    "categoryId": 5,
+    "isFeatured": false,
+    "platforms": ["PC"],
+    "rating": 4.6,
+    "releaseDate": "2021-02-02"
+  },
+  {
+    "id": 19,
+    "title": "Dark Souls III",
+    "price": 40,
+    "categoryId": 2,
+    "isFeatured": false,
+    "platforms": ["PC", "PS5", "Xbox"],
+    "rating": 4.7,
+    "releaseDate": "2016-04-12"
+  },
+  {
+    "id": 20,
+    "title": "Counter-Strike 2",
+    "price": 0,
+    "categoryId": 1,
+    "isFeatured": true,
+    "platforms": ["PC"],
+    "rating": 4.4,
+    "releaseDate": "2023-09-27"
+  }
+]

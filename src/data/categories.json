@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Hành động",
+    "description": "Các game tập trung vào chiến đấu, phản xạ nhanh và gameplay kịch tính.",
+    "totalGames": 3
+  },
+  {
+    "id": 2,
+    "name": "Nhập vai",
+    "description": "Game cho phép người chơi hóa thân thành nhân vật và phát triển theo cốt truyện.",
+    "totalGames": 2
+  },
+  {
+    "id": 3,
+    "name": "Thể thao",
+    "description": "Game mô phỏng các môn thể thao như bóng đá, bóng rổ...",
+    "totalGames": 2
+  },
+  {
+    "id": 4,
+    "name": "Chiến thuật",
+    "description": "Game yêu cầu người chơi suy nghĩ chiến lược và lập kế hoạch.",
+    "totalGames": 1
+  },
+  {
+    "id": 5,
+    "name": "Sinh tồn",
+    "description": "Game tập trung vào việc sống sót trong môi trường khắc nghiệt.",
+    "totalGames": 2
+  }
+]
